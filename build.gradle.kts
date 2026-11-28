@@ -1,6 +1,6 @@
 plugins {
     id("com.gradleup.shadow") version "9.6.1"
-    id("com.github.jmongard.git-semver-plugin") version "0.19.6"
+    id("com.github.jmongard.git-semver-plugin") version "0.20.0"
     kotlin("jvm") version "2.4.21"
 }
 
